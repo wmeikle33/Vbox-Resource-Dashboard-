@@ -1,6 +1,7 @@
 # Vbox-Resource-Dashboard-
 
 ## 
+```text
 
 ├── .github/workflows/    # Optional: CI/CD automation testing
 ├── backend/              # Python or Go code for the metric collector
@@ -11,5 +12,7 @@
 │   └── app.js
 ├── README.md             # The most important file for your portfolio
 └── screenshot.png        # A visual preview of your beautiful dashboard
+
+```
 
 ##
